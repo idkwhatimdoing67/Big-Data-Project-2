@@ -56,6 +56,10 @@ def fetch_seattle_attractions(
         resp = requests.post(
             OVERPASS_URL,
             data={"data": SEATTLE_OVERPASS_QUERY},
+            headers={
+                "User-Agent": "SafeStay-Seattle-Group05/1.0 (course-project)",
+                "Accept": "application/json",
+            },
             timeout=65,
         )
         resp.raise_for_status()
