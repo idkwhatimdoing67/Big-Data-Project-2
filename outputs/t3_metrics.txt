@@ -1,0 +1,56 @@
+Actual averages cover all 36 calendar months. Absent neighbourhood-months count as zero.
+Spearman uses mean ranks for ties. Model top five breaks rating ties by estimate, then name.
+Median absolute percentage error excludes actual counts of zero.
+Values from models are LLM estimates. Invalid rows are excluded from the scores.
+
+groq / openai/gpt-oss-120b / without_data
+  matched_neighbourhoods: 58
+  spearman: 0.3730582571546197
+  top_5_overlap: 2
+  median_percentage_error: 88.5842269580562
+  percentage_error_sample_size: 58
+  real_top_5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'QUEEN ANNE', 'NORTHGATE', 'SLU/CASCADE']
+  model_top_5: ['DOWNTOWN COMMERCIAL', 'CAPITOL HILL', 'UNIVERSITY', 'CHINATOWN/INTERNATIONAL DISTRICT', 'SODO']
+  missing: []
+  invented: []
+  duplicates: []
+  validation_errors: []
+
+groq / openai/gpt-oss-120b / with_data
+  matched_neighbourhoods: 58
+  spearman: 0.9552734135289974
+  top_5_overlap: 5
+  median_percentage_error: 0.0
+  percentage_error_sample_size: 58
+  real_top_5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'QUEEN ANNE', 'NORTHGATE', 'SLU/CASCADE']
+  model_top_5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'QUEEN ANNE', 'NORTHGATE', 'SLU/CASCADE']
+  missing: []
+  invented: []
+  duplicates: []
+  validation_errors: []
+
+ollama / gemma3:4b / without_data
+  matched_neighbourhoods: 57
+  spearman: 0.269955447697243
+  top_5_overlap: 2
+  median_percentage_error: 84.14096916299559
+  percentage_error_sample_size: 57
+  real_top_5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'QUEEN ANNE', 'NORTHGATE', 'SLU/CASCADE']
+  model_top_5: ['PIONEER SQUARE', 'BELLTOWN', 'CAPITOL HILL', 'MADISON PARK', 'DOWNTOWN COMMERCIAL']
+  missing: ['MONTLAKE/PORTAGE BAY']
+  invented: ['BELLINGHAM', 'MONT LAKE/PORTAGE BAY']
+  duplicates: []
+  validation_errors: []
+
+ollama / gemma3:4b / with_data
+  matched_neighbourhoods: 58
+  spearman: 0.7415343628047449
+  top_5_overlap: 4
+  median_percentage_error: 7.9280958721704415
+  percentage_error_sample_size: 58
+  real_top_5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'QUEEN ANNE', 'NORTHGATE', 'SLU/CASCADE']
+  model_top_5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'QUEEN ANNE', 'NORTHGATE', 'BALLARD SOUTH']
+  missing: []
+  invented: []
+  duplicates: []
+  validation_errors: []

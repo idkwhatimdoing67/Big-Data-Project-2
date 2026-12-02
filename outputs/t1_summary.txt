@@ -1,0 +1,17 @@
+Raw source rows: 253,652
+Exact duplicate source rows removed: before=253,652, after=253,652, removed=0
+Rows without a valid date removed: before=253,652, after=253,652, removed=0
+Rows without a neighbourhood removed: before=253,652, after=251,327, removed=2,325
+Rows without valid coordinates removed: before=251,327, after=216,983, removed=34,344
+Rows outside the Seattle city polygon removed: before=216,983, after=216,648, removed=335
+Additional offences or duplicate entries under one report removed: before=216,648, after=189,537, removed=27,111
+Neighbourhoods: 58
+Date range in Seattle local time: 2022-01-01 00:00:00 through 2024-12-31 23:55:00
+Socrata pages retrieved: 2026-12-01T19:15:33.471797+00:00 through 2026-12-01T19:33:38.938098+00:00
+City polygon retrieved: 2026-12-01T19:33:39.163397+00:00
+SPD source: https://data.seattle.gov/Public-Safety/SPD-Crime-Data-2008-Present/tazs-3rd5/data_preview
+Boundary source: https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Seattle_Area_Polygon/FeatureServer/0/query
+Category mapping: PERSON or PERSONS → persons. PROPERTY → property. All other or missing categories → other.
+Unit: one usable report_number. Missing report IDs fall back to offence ID, then a field hash.
+For multi-offence reports choose persons before property before other, then earliest date and stable row hash.
+Rows without a source offence date cannot meet the API date filter.

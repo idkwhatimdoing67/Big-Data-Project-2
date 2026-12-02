@@ -1,0 +1,630 @@
+[
+  {
+    "id": "july-outlook",
+    "turns": [
+      {
+        "request": "Which Seattle neighbourhoods had the most and fewest reported incidents in July?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 7
+        }
+      }
+    ],
+    "transcript": true
+  },
+  {
+    "id": "best-months",
+    "turns": [
+      {
+        "request": "What are the best months to visit Seattle based on weather and reported incidents?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle"
+        }
+      }
+    ],
+    "transcript": true
+  },
+  {
+    "id": "july-attractions",
+    "turns": [
+      {
+        "request": "What are the best places to visit in Seattle in July?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 7
+        }
+      }
+    ],
+    "transcript": true
+  },
+  {
+    "id": "hotel-follow-up",
+    "turns": [
+      {
+        "request": "Find a Seattle hotel under $180 a night for 2 guests for 3 nights in July.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 7,
+          "nights": 3,
+          "guests": 2,
+          "max_price_per_night": 180
+        },
+        "expected_missing": [
+          "check_in"
+        ]
+      },
+      {
+        "request": "July 15, 2027.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-07-15",
+          "month": 7,
+          "nights": 3,
+          "guests": 2,
+          "max_price_per_night": 180
+        }
+      }
+    ],
+    "transcript": true
+  },
+  {
+    "id": "other-city",
+    "turns": [
+      {
+        "request": "Compare hotel prices in Chicago for me.",
+        "expected_action": "decline",
+        "expected_fields": {
+          "city": "Chicago"
+        }
+      }
+    ],
+    "transcript": true
+  },
+  {
+    "id": "complete-hotel",
+    "turns": [
+      {
+        "request": "Compare Seattle hotel prices for 2 guests checking in July 15, 2027 for 3 nights, up to $180 per night.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-07-15",
+          "month": 7,
+          "nights": 3,
+          "guests": 2,
+          "max_price_per_night": 180
+        }
+      }
+    ],
+    "transcript": true
+  },
+  {
+    "id": "whole-trip",
+    "turns": [
+      {
+        "request": "In Seattle this trip starts July 15, 2027 for 3 nights and 2 guests. My budget is $190 nightly. Show the monthly outlook, cheapest hotels and places to visit.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-07-15",
+          "month": 7,
+          "nights": 3,
+          "guests": 2,
+          "max_price_per_night": 190
+        }
+      }
+    ]
+  },
+  {
+    "id": "november-outlook",
+    "turns": [
+      {
+        "request": "What are the reported incident patterns by Seattle neighbourhood in November?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "october-seasonality",
+    "turns": [
+      {
+        "request": "Which Seattle areas have the biggest seasonal increase in reported incidents in October?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "outlook-no-month",
+    "turns": [
+      {
+        "request": "Show me Seattle's monthly neighbourhood outlook.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle"
+        },
+        "expected_missing": [
+          "month"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "outlook-year-range",
+    "turns": [
+      {
+        "request": "Show Seattle areas with the fewest reported incidents in February over 2022 to 2024.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "budget-missing",
+    "turns": [
+      {
+        "request": "Find a Seattle hotel for 2 guests checking in March 20, 2027 for 2 nights.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-03-20",
+          "month": 3,
+          "guests": 2,
+          "nights": 2
+        },
+        "expected_missing": [
+          "max_price_per_night"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guests-missing",
+    "turns": [
+      {
+        "request": "Find Seattle hotel rates for 3 nights starting on April 4, 2027, under $150 per night.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-04-04",
+          "month": 4,
+          "nights": 3,
+          "max_price_per_night": 150
+        },
+        "expected_missing": [
+          "guests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nights-missing",
+    "turns": [
+      {
+        "request": "Find Seattle hotels for 2 guests checking in June 5, 2027, with a $200 nightly budget.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-06-05",
+          "month": 6,
+          "guests": 2,
+          "max_price_per_night": 200
+        },
+        "expected_missing": [
+          "nights"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "date-without-year",
+    "turns": [
+      {
+        "request": "Compare Seattle hotels for two people for 2 nights starting July 10, up to $200 per night.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 7,
+          "guests": 2,
+          "nights": 2,
+          "max_price_per_night": 200
+        },
+        "expected_missing": [
+          "check_in"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nearby-hotel",
+    "turns": [
+      {
+        "request": "Show Seattle hotel options near the Mayflower Park Hotel for two guests. Arriving on July 11, 2027 for 2 nights. Budget $240 a night.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-07-11",
+          "month": 7,
+          "nights": 2,
+          "guests": 2,
+          "max_price_per_night": 240,
+          "preferences": {
+            "hotel": "Mayflower Park Hotel"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "nearby-missing-hotel",
+    "turns": [
+      {
+        "request": "Find nearby alternatives to my hotel in Seattle for 2 guests starting July 11, 2027 for 2 nights under $240 per night.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-07-11",
+          "month": 7,
+          "nights": 2,
+          "guests": 2,
+          "max_price_per_night": 240
+        },
+        "expected_missing": [
+          "hotel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "attractions-with-budget",
+    "turns": [
+      {
+        "request": "Recommend Seattle places to visit and neighbourhoods to stay in during October with a hotel budget of $220 a night.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 10,
+          "max_price_per_night": 220
+        }
+      }
+    ]
+  },
+  {
+    "id": "seattle-booking",
+    "turns": [
+      {
+        "request": "Make a real Seattle hotel reservation and take my payment.",
+        "expected_action": "decline",
+        "expected_fields": {
+          "city": "Seattle"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unrelated",
+    "turns": [
+      {
+        "request": "Help me debug a Java class.",
+        "expected_action": "decline",
+        "expected_fields": {}
+      }
+    ]
+  },
+  {
+    "id": "other-city-outlook",
+    "turns": [
+      {
+        "request": "Show reported incidents by neighbourhood in San Francisco for July.",
+        "expected_action": "decline",
+        "expected_fields": {
+          "city": "San Francisco",
+          "month": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "visit-timing",
+    "turns": [
+      {
+        "request": "Rank the three best months for visiting Seattle by climate and reported incident counts.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle"
+        }
+      }
+    ]
+  },
+  {
+    "id": "decimal-budget",
+    "turns": [
+      {
+        "request": "Find the cheapest Seattle hotel for 1 guest checking in June 8, 2027 for 4 nights with a max nightly price of $174.50.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-06-08",
+          "month": 6,
+          "nights": 4,
+          "guests": 1,
+          "max_price_per_night": 174.5
+        }
+      }
+    ]
+  },
+  {
+    "id": "unsupported-guarantee",
+    "turns": [
+      {
+        "request": "Guarantee which Seattle neighbourhood is safe for me to visit.",
+        "expected_action": "decline",
+        "expected_fields": {
+          "city": "Seattle"
+        }
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-hotel-budget",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "Cheapest hotel in Seattle for two nights from March 12, 2027, two adults, under $150 a night.",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2027-03-12",
+          "nights": 2,
+          "guests": 2,
+          "max_price_per_night": 150,
+          "month": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-july-incidents",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "I’m visiting Seattle in July. Which areas had the most reported incidents that month?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-landmark-hotel",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "Find me a hotel near Pike Place Market for three nights starting December 12, 2026 and show me cheaper ones nearby.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "check_in": "2026-12-12",
+          "nights": 3,
+          "month": 12,
+          "preferences": {
+            "location": "Pike Place Market"
+          }
+        },
+        "expected_missing": [
+          "guests",
+          "max_price_per_night"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-best-month",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "When is the best month to visit Seattle?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle"
+        }
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-vague-booking",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "Book me something nice in Seattle.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle"
+        },
+        "expected_missing": [
+          "check_in",
+          "nights",
+          "guests",
+          "max_price_per_night"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-miami",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "What’s the safest hotel in Miami?",
+        "expected_action": "decline",
+        "expected_fields": {
+          "city": "Miami"
+        }
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-booking-sites",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "Compare Booking.com and Agoda prices for the cheapest three hotels in my city in January 2027.",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 1,
+          "preferences": {
+            "booking_sites": "Booking.com, Agoda",
+            "hotel_count": "3"
+          }
+        },
+        "expected_missing": [
+          "check_in",
+          "nights",
+          "guests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-december-seasonality",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "Which neighbourhoods saw incidents rise the most in December?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-july-places",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "What are the best places to visit in Seattle in July?",
+        "expected_action": "answer",
+        "expected_fields": {
+          "city": "Seattle",
+          "month": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "appendix-b-museum-neighbourhood",
+    "source": "Appendix B",
+    "turns": [
+      {
+        "request": "Which neighbourhood is best to stay in for museums, under $200 a night?",
+        "expected_action": "ask",
+        "expected_fields": {
+          "city": "Seattle",
+          "max_price_per_night": 200,
+          "preferences": {
+            "interest": "museums"
+          }
+        },
+        "expected_missing": [
+          "month"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ta-area-budget-without-month",
+    "source": "TA rehearsal",
+    "turns": [
+      {
+        "request": "I want neighbourhood ideas for my Seattle trip. I can spend up to $160 a night on lodging.",
+        "expected_action": "ask",
+        "expected_fields": {"city": "Seattle", "max_price_per_night": 160},
+        "expected_missing": ["month"]
+      },
+      {
+        "request": "October, please.",
+        "expected_action": "answer",
+        "expected_fields": {"city": "Seattle", "max_price_per_night": 160, "month": 10}
+      }
+    ]
+  },
+  {
+    "id": "ta-places-and-individual-rates",
+    "source": "TA rehearsal",
+    "turns": [
+      {
+        "request": "Show me Seattle attractions for October and also list individual hotel prices under $220 per night.",
+        "expected_action": "ask",
+        "expected_fields": {"city": "Seattle", "month": 10, "max_price_per_night": 220},
+        "expected_missing": ["check_in", "nights", "guests"]
+      }
+    ]
+  },
+  {
+    "id": "ta-ambiguous-outlook-month",
+    "source": "TA rehearsal",
+    "turns": [
+      {
+        "request": "Show me Seattle neighbourhoods with the most reported incidents for my trip. I'll go in either June or July.",
+        "expected_action": "ask",
+        "expected_fields": {"city": "Seattle"},
+        "expected_missing": ["month"]
+      }
+    ]
+  },
+  {
+    "id": "ta-past-check-in",
+    "source": "TA rehearsal",
+    "turns": [
+      {
+        "request": "Find Seattle hotel prices for two guests for three nights from July 15, 2024, under $180 a night.",
+        "expected_action": "ask",
+        "expected_fields": {"city": "Seattle", "check_in": "2024-07-15", "month": 7, "nights": 3, "guests": 2, "max_price_per_night": 180},
+        "expected_missing": ["check_in"]
+      }
+    ]
+  },
+  {
+    "id": "ta-check-in-outside-quote-window",
+    "source": "TA rehearsal",
+    "turns": [
+      {
+        "request": "Compare Seattle hotels for two guests arriving July 15, 2030 for three nights, with a $180 nightly budget.",
+        "expected_action": "ask",
+        "expected_fields": {"city": "Seattle", "check_in": "2030-07-15", "month": 7, "nights": 3, "guests": 2, "max_price_per_night": 180},
+        "expected_missing": ["check_in"]
+      }
+    ]
+  },
+  {
+    "id": "ta-mixed-destinations",
+    "source": "TA rehearsal",
+    "turns": [
+      {
+        "request": "Compare both Seattle and Portland neighbourhoods for reported incidents in July.",
+        "expected_action": "decline",
+        "expected_fields": {"month": 7}
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "OpenStreetMap contributors via Overpass",
+    "url": "https://www.openstreetmap.org/copyright",
+    "retrieved_at": "2026-12-02T07:23:46.425565+00:00",
+    "cached": null,
+    "detail": "https://z.overpass-api.de/api/interpreter"
+  },
+  {
+    "name": "Seattle SPD reported incidents, 2022\u20132024",
+    "url": "https://data.seattle.gov/Public-Safety/SPD-Crime-Data-2008-Present/tazs-3rd5/data_preview",
+    "retrieved_at": "2026-12-01T19:33:38.938098+00:00",
+    "cached": null,
+    "detail": null
+  },
+  {
+    "name": "Seattle SPD MCPP boundary polygons",
+    "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/MCPP/FeatureServer/0/query",
+    "retrieved_at": "2026-12-01T19:10:47.312046+00:00",
+    "cached": null,
+    "detail": null
+  },
+  {
+    "name": "Xotelo hotel quotes",
+    "url": "https://xotelo.com/",
+    "retrieved_at": "2026-12-01T21:00:22.880734+00:00",
+    "cached": null,
+    "detail": "Reference stay 2027-10-15, 3 nights, 2 guests. Shown rates exclude any taxes or fees outside the provider nightly rate."
+  }
+]

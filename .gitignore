@@ -1,6 +1,11 @@
-﻿.venv/
-__pycache__/
-*.pyc
 .env
-data/raw/
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
 cache/
+data/raw/
+outputs/**/_SUCCESS
+outputs/**/.*.crc
+*.pyc
+submission/

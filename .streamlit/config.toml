@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#00665C"
+backgroundColor = "#FCFDFC"
+secondaryBackgroundColor = "#EDF4F0"
+textColor = "#172B27"
+font = "sans serif"
+baseRadius = "0.625rem"
+borderColor = "#CBD9D3"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#EDF4F0"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "viewer"
